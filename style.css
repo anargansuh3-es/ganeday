@@ -1,0 +1,16 @@
+.chat {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    min-height: 600px;
+    /* fixed өндөр биш */
+    background: #0f162f;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.chat aside {
+    padding: 20px;
+    background: #111836;
+    position: relative;
+    /* 🔑 fixed / sticky биш */
+}
